@@ -1,7 +1,19 @@
 # QuickBuy Online Store
 
 QuickBuy is a web storefront and admin panel. Customers create accounts, browse products, manage a cart, place orders in PKR, and view order history. Administrators manage the catalog, order statuses, and customer accounts.
+## 🖥️ Application Preview
 
+![BakarCipher EvidenceVault Application Preview](./application-preview.png)
+
+### Preserve. Protect. Prove.
+
+BakarCipher EvidenceVault is a security-focused digital evidence management platform designed for digital forensic investigators, cybersecurity professionals, and incident response teams.
+
+The platform focuses on secure evidence preservation, cryptographic integrity verification, chain-of-custody tracking, and accountable evidence management through a professional interface.
+
+**Digital Forensics | Evidence Integrity | Chain of Custody**
+
+---
 ## User roles and features
 
 | Role | Entry point | Features |
